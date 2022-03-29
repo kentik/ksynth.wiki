@@ -1,0 +1,13 @@
+## Unreleased
+
+* add knock subcommand
+* add New Relic exporter
+* use random source port for knock probes
+
+## 1.1.0 - 2022-03-23
+
+* include agent public IPv4 & IPv6 addresses in status reports
+* dependency updates including significant TLS & DNS-related changes
+* use bound local address for DNS resolution & query tasks
+
+## 1.0.0 - 2022-02-03
