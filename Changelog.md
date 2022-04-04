@@ -3,6 +3,8 @@
 * add knock subcommand
 * add New Relic exporter
 * use random source port for knock probes
+* use tracing-subscriber logger
+* increment log level on SIGUSR2
 
 ## 1.1.0 - 2022-03-23
 
