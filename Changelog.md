@@ -1,5 +1,7 @@
 ## Unreleased
 
+## 1.2.0 - 2022-04-10
+
 * add knock subcommand
 * add New Relic exporter
 * use random source port for knock probes
