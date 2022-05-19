@@ -1,5 +1,10 @@
 ## Unreleased
 
+* add Debian CA certs to Docker image
+* add optional OpenTelemetry exporter
+* update all dependencies
+* instrument task execution
+
 ## 1.2.0 - 2022-04-10
 
 * add knock subcommand
