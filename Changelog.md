@@ -1,5 +1,6 @@
 ## Unreleased
 
+* add agent control interface
 * add Debian CA certs to Docker image
 * add optional OpenTelemetry exporter
 * update all dependencies
