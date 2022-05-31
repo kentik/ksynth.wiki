@@ -1,4 +1,4 @@
-## Unreleased
+## 1.3.0 - 2022-05-30
 
 * add agent control interface
 * add Debian CA certs to Docker image
