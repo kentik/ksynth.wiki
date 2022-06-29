@@ -1,3 +1,8 @@
+## Unreleased
+
+* support multiple regions in one process
+* accept inbound TCP & UDP traffic
+
 ## 1.3.0 - 2022-05-30
 
 * add agent control interface
