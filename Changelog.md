@@ -1,4 +1,4 @@
-## Unreleased
+## 1.4.0 - 2022-07-06
 
 * support multiple regions in one process
 * accept inbound TCP & UDP traffic
