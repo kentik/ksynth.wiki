@@ -5,6 +5,10 @@
 * binaries for aarch64 & x86_64 macOS
 * packages for Debian 11, Ubuntu 22.04, and RHEL 9
 
+## 1.4.1 - 2022-10-21
+
+* fix env var fallback for command line args
+
 ## 1.4.0 - 2022-07-06
 
 * support multiple regions in one process
